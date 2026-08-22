@@ -1,0 +1,7 @@
+{
+  "name": "EduShield: Multi-Layered Data Security",
+  "description": "A high-security cloud portal for educational institutions featuring AES-256 encryption, QR-code traceability, and AI-powered real-time monitoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
